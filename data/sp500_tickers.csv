@@ -13,7 +13,6 @@ ADP,ADP,Automatic Data Processing,Industrials,0000008670
 ADSK,ADSK,Autodesk,Information Technology,0000769397
 AEE,AEE,Ameren,Utilities,0001002910
 AEP,AEP,American Electric Power,Utilities,0000004904
-AES,AES,AES Corporation,Utilities,0000874761
 AFL,AFL,Aflac,Financials,0000004977
 AIG,AIG,American International Group,Financials,0000005272
 AIZ,AIZ,Assurant,Financials,0001267238
@@ -389,6 +388,7 @@ REG,REG,Regency Centers,Real Estate,0000910606
 REGN,REGN,Regeneron Pharmaceuticals,Health Care,0000872589
 RF,RF,Regions Financial Corporation,Financials,0001281761
 RJF,RJF,Raymond James Financial,Financials,0000720005
+RKT,RKT,Rocket Companies,Financials,0001805284
 RL,RL,Ralph Lauren Corporation,Consumer Discretionary,0001037038
 RMD,RMD,ResMed,Health Care,0000943819
 ROK,ROK,Rockwell Automation,Industrials,0001024478
@@ -406,6 +406,7 @@ SJM,SJM,J.M. Smucker Company (The),Consumer Staples,0000091419
 SKYD,SKYD,Skydance,Communication Services,0002041610
 SLB,SLB,Schlumberger,Energy,0000087347
 SMCI,SMCI,Supermicro,Information Technology,0001375365
+SN,SN,SharkNinja,Consumer Discretionary,0001957132
 SNA,SNA,Snap-on,Industrials,0000091440
 SNDK,SNDK,Sandisk,Information Technology,0002023554
 SNPS,SNPS,Synopsys,Information Technology,0000883241
@@ -428,7 +429,6 @@ SYY,SYY,Sysco,Consumer Staples,0000096021
 T,T,AT&T,Communication Services,0000732717
 TDG,TDG,TransDigm Group,Industrials,0001260221
 TDY,TDY,Teledyne Technologies,Information Technology,0001094285
-TECH,TECH,Bio-Techne,Health Care,0000842023
 TEL,TEL,TE Connectivity,Information Technology,0001385157
 TER,TER,Teradyne,Information Technology,0000097210
 TFC,TFC,Truist Financial,Financials,0000092230
