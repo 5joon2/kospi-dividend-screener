@@ -39,7 +39,6 @@ APH,APH,Amphenol,Information Technology,0000820313
 APO,APO,Apollo Global Management,Financials,0001858681
 APP,APP,AppLovin,Communication Services,0001751008
 APTV,APTV,Aptiv,Consumer Discretionary,0001521332
-ARE,ARE,Alexandria Real Estate Equities,Real Estate,0001035443
 ARES,ARES,Ares Management,Financials,0001176948
 ATO,ATO,Atmos Energy,Utilities,0000731802
 AVGO,AVGO,Broadcom,Information Technology,0001730168
@@ -281,6 +280,7 @@ LIN,LIN,Linde plc,Materials,0001707925
 LITE,LITE,Lumentum,Information Technology,0001633978
 LLY,LLY,Lilly (Eli),Health Care,0000059478
 LMT,LMT,Lockheed Martin,Industrials,0000936468
+LNG,LNG,Cheniere Energy,Energy,0000003570
 LNT,LNT,Alliant Energy,Utilities,0000352541
 LOW,LOW,Lowe's,Consumer Discretionary,0000060667
 LRCX,LRCX,Lam Research,Information Technology,0000707549
@@ -307,7 +307,6 @@ MLM,MLM,Martin Marietta Materials,Materials,0000916076
 MMM,MMM,3M,Industrials,0000066740
 MNST,MNST,Monster Beverage,Consumer Staples,0000865752
 MO,MO,Altria,Consumer Staples,0000764180
-MOS,MOS,Mosaic Company (The),Materials,0001285785
 MPC,MPC,Marathon Petroleum,Energy,0001510295
 MPWR,MPWR,Monolithic Power Systems,Information Technology,0001280452
 MRK,MRK,Merck & Co.,Health Care,0000310158
@@ -391,6 +390,7 @@ RJF,RJF,Raymond James Financial,Financials,0000720005
 RKT,RKT,Rocket Companies,Financials,0001805284
 RL,RL,Ralph Lauren Corporation,Consumer Discretionary,0001037038
 RMD,RMD,ResMed,Health Care,0000943819
+ROIV,ROIV,Roivant Sciences,Health Care,0001635088
 ROK,ROK,Rockwell Automation,Industrials,0001024478
 ROL,ROL,"Rollins, Inc.",Industrials,0000084839
 ROP,ROP,Roper Technologies,Information Technology,0000882835
